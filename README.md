@@ -23,6 +23,6 @@ Welcome to FROST CLIENT — a sleek, icy-themed Minecraft companion built for pl
 
 Designed with iPhone users in mind, FROST CLIENT gives you a clean, easy-to-use interface wherever you play.
 
-FROST CLIENT — Stay Frosty. Play Your Way.
+FROST CLIENT — Have Fun Stay Frosty. Play Your Way.
 
-.
+
